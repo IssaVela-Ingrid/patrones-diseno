@@ -1,0 +1,16 @@
+{
+    "name": "usuario/patrones-diseno",
+    "description": "Ejercicios de patrones de diseño en PHP.",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "SoporteWeb",
+            "email": "soporteweb@itcha.edu.sv"
+        }
+    ],
+    "require": {}
+}

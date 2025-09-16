@@ -1,0 +1,14 @@
+# Directorios de Composer
+/vendor/
+/composer.lock
+
+# Archivos de configuración y logs
+.env
+.env.example
+*.log
+
+# Archivos de IDE y sistema operativo
+.idea/          # Directorio de IntelliJ/PHPStorm
+.vscode/        # Directorio de VS Code
+.DS_Store       # macOS
+Thumbs.db       # Windows
